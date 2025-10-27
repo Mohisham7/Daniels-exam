@@ -1,0 +1,550 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.logo,
+.Montserrat-font {
+  font-family: Montserrat, sans-serif;
+}
+nav ul a,
+.Poppins-font {
+  font-family: Poppins, sans-serif;
+}
+
+.bg-body-tertiary {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.navbar-toggler-icon {
+  background-image: url("./img/tog.png");
+}
+
+@media screen and (min-width: 991px) {
+  .navbar-collapse {
+    background-color: transparent;
+  }
+}
+
+.navbar-collapse {
+  flex-grow: 0;
+}
+
+.navbar-nav .nav-link span {
+  color: rgb(12, 11, 11);
+
+  position: relative;
+  display: inline-block;
+}
+
+.navbar-nav .nav-link span::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: rgb(43, 6, 208);
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link.active span::before {
+  width: 100%;
+}
+
+/* ----------- start header bar --------- */
+
+.bg-img {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)),
+    url(./img/bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+}
+
+.font-size-huge {
+  font-size: 3rem;
+}
+
+.font-size-2rem {
+  font-size: 2.5rem;
+}
+
+header .animation::after {
+  font-family: Montserrat, sans-serif;
+  content: "";
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #fff;
+  animation: type 11s infinite;
+}
+@keyframes type {
+  /* Designer: ÙƒØªØ§Ø¨Ø© (8) + Ù…Ø³Ø­ (8) */
+  0.000% {
+    content: "D|";
+  }
+  1.667% {
+    content: "De|";
+  }
+  3.333% {
+    content: "Des|";
+  }
+  5.000% {
+    content: "Desi|";
+  }
+  6.667% {
+    content: "Desig|";
+  }
+  8.333% {
+    content: "Design|";
+  }
+  10.000% {
+    content: "Designe|";
+  }
+  11.667% {
+    content: "Designer|";
+  }
+  13.333% {
+    content: "Designe|";
+  }
+  15.000% {
+    content: "Design|";
+  }
+  16.667% {
+    content: "Desig|";
+  }
+  18.333% {
+    content: "Desi|";
+  }
+  20.000% {
+    content: "Des|";
+  }
+  21.667% {
+    content: "De|";
+  }
+  23.333% {
+    content: "D|";
+  }
+  25.000% {
+    content: "";
+  }
+
+  26.667% {
+    content: "D|";
+  }
+  28.333% {
+    content: "De|";
+  }
+  30.000% {
+    content: "Dev|";
+  }
+  31.667% {
+    content: "Deve|";
+  }
+  33.333% {
+    content: "Devel|";
+  }
+  35.000% {
+    content: "Develo|";
+  }
+  36.667% {
+    content: "Develop|";
+  }
+  38.333% {
+    content: "Develope|";
+  }
+  40.000% {
+    content: "Developer|";
+  }
+  41.667% {
+    content: "Develope|";
+  }
+  43.333% {
+    content: "Develop|";
+  }
+  45.000% {
+    content: "Develo|";
+  }
+  46.667% {
+    content: "Devel|";
+  }
+  48.333% {
+    content: "Deve|";
+  }
+  50.000% {
+    content: "Dev|";
+  }
+  51.667% {
+    content: "De|";
+  }
+  53.333% {
+    content: "D|";
+  }
+  55.000% {
+    content: "";
+  }
+
+  56.667% {
+    content: "M|";
+  }
+  58.333% {
+    content: "Mo|";
+  }
+  60.000% {
+    content: "Moh|";
+  }
+  61.667% {
+    content: "Moha|";
+  }
+  63.333% {
+    content: "Moham|";
+  }
+  65.000% {
+    content: "Mohame|";
+  }
+  66.667% {
+    content: "Mohamed |";
+  }
+  68.333% {
+    content: "Mohamed H|";
+  }
+  70.000% {
+    content: "Mohamed Hi|";
+  }
+  71.667% {
+    content: "Mohamed His|";
+  }
+  73.333% {
+    content: "Mohamed Hish|";
+  }
+  75.000% {
+    content: "Mohamed Hisha|";
+  }
+  76.667% {
+    content: "Mohamed Hisham|";
+  }
+  78.333% {
+    content: "Mohamed Hisha|";
+  }
+  80.000% {
+    content: "Mohamed Hish|";
+  }
+  81.667% {
+    content: "Mohamed His|";
+  }
+  83.333% {
+    content: "Mohamed Hi|";
+  }
+  85.000% {
+    content: "Mohamed H|";
+  }
+  86.667% {
+    content: "Mohamed |";
+  }
+  88.333% {
+    content: "Mohame|";
+  }
+  90.000% {
+    content: "Moham|";
+  }
+  91.667% {
+    content: "Moha|";
+  }
+  93.333% {
+    content: "Moh|";
+  }
+  95.000% {
+    content: "Mo|";
+  }
+  96.667% {
+    content: "M";
+  }
+  98.333% {
+    content: "";
+  }
+  100.000% {
+    content: "";
+  }
+}
+
+header div span i:first-child {
+  opacity: 0.5;
+}
+
+.social-icon-header {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* About */
+
+#aboutme .row .col-lg-5 .img1 {
+  position: relative;
+  width: 90%;
+  left: 10%;
+}
+
+#aboutme .image-container {
+  width: 80%;
+  height: 80%;
+  left: 4%;
+  bottom: -7%;
+
+  background-image: url(img/dots.png);
+  background-repeat: repeat;
+  z-index: -1;
+}
+
+.progress-bar {
+  background-color: rgb(28, 28, 28);
+}
+
+.progress {
+  height: 27px;
+}
+
+#aboutme .progress {
+  box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+}
+
+#aboutme .btn {
+  font-size: 13px;
+  transition: all 0.5s ease;
+  padding: 10px 30px;
+}
+
+#aboutme .butt {
+  color: #ffffff;
+  background-color: black;
+}
+
+#aboutme .butt:hover {
+  color: black;
+  background-color: white;
+}
+#aboutme .but {
+  color: black;
+  background-color: #ffffff;
+}
+
+#aboutme .but:hover {
+  color: #ffffff;
+  background-color: black;
+}
+/* Services */
+.font-size-huge2 {
+  font-size: 3rem;
+}
+
+#Services h3:after,
+#Testimonials h3::after,
+#Team h3:after,
+#Contact h3:after {
+  content: "";
+  width: 100%;
+  height: 25px;
+  background-image: url(img/dots.png);
+  background-repeat: repeat;
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  z-index: -2;
+}
+
+.card-ac .fa-solid {
+  color: rgb(246, 238, 238);
+  transition: color 0.3s ease;
+}
+
+.card-ac:hover .fa-solid {
+  color: black;
+}
+
+.card-ac .fa {
+  color: rgb(23, 23, 23);
+  transition: color 0.3s ease;
+}
+
+.card-ac:hover .fa {
+  color: #f4f4f4;
+}
+
+/* Portfolio */
+
+.margin-top-huge {
+  margin-top: 32px;
+}
+#pills-tab .nav-link.active {
+  color: #343434;
+  background-color: white;
+}
+
+#pills-tab .nav-link {
+  color: #343434;
+}
+
+#pills-tab .nav-link span {
+  position: relative;
+}
+
+#pills-tab .nav-link span::before {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #343434;
+  transition: width 0.3s ease;
+}
+
+#pills-tab .nav-link.active span::before {
+  width: 100%;
+}
+
+#Portfolio h3:after {
+  content: "";
+  width: 100%;
+  height: 25px;
+  background-image: url(img/dots.png);
+  background-repeat: repeat;
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  z-index: -1;
+}
+
+#Portfolio .card .img-overlay {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  right: 5px;
+  bottom: 5px;
+  background: rgba(255, 255, 255, 0.95);
+  opacity: 0;
+  transition: all 0.5s;
+  z-index: 2;
+}
+
+#Portfolio .card:hover .img-overlay {
+  opacity: 1;
+}
+
+#Portfolio .fa-solid,
+#Portfolio .fa {
+  transition: color 0.3s ease;
+}
+
+#Portfolio a.social-icon-header:hover .fa-solid {
+  color: white;
+}
+
+#Portfolio a.social-icon-header:hover .fa {
+  color: black;
+}
+/* Testimonials */
+.img-cir {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #748182;
+}
+
+.top-custom {
+  top: 110%;
+}
+
+.fs-small {
+  font-size: 14px;
+}
+
+.custum-margin-y {
+  margin-bottom: 80px;
+}
+.p-small {
+  font-size: 16px;
+}
+/* team */
+
+#Team .card .position-relative {
+  overflow: hidden;
+}
+
+#Team .card img {
+  transition: scale 0.5s ease;
+}
+
+#Team .card :hover img {
+  scale: 1.1;
+}
+
+#Team .card .img-overlay {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  right: 5px;
+  bottom: 5px;
+  background: rgba(255, 255, 255, 0.95);
+  scale: 0.5;
+  transform: rotatey(180deg);
+  opacity: 0;
+  transition: all 0.5s ease;
+  z-index: 2;
+  cursor: pointer;
+}
+
+#Team .card:hover .img-overlay {
+  scale: 1;
+  opacity: 1;
+  transform: rotatey(360deg);
+}
+
+#Team a.social-icon-header:hover .fa-solid {
+  color: white;
+}
+
+#Team a.social-icon-header:hover .fab {
+  color: black;
+}
+/* contact */
+.card-ac .fas {
+  transition: color 0.3s ease;
+}
+
+.card-ac:hover .fas {
+  color: #f4f4f4;
+}
+
+.form-control:focus {
+  color: lightgray;
+  background-color: rgb(247, 247, 247);
+  border-color: transparent;
+  outline: 0;
+  box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0);
+}
+
+.form-control {
+  border: none;
+}
+
+#Contact .butt {
+  color: #ffffff;
+  background-color: black;
+}
+
+#Contact .butt:hover {
+  color: black;
+  background-color: white;
+}
+
+#Contact .butt {
+  padding: 10px 40px;
+}
